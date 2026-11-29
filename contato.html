@@ -1,0 +1,82 @@
+	<!DOCTYPE html>
+<html lang="pt-br">
+<head> 
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Mario's Pizzeria</title>
+
+        <link rel="stylesheet" href="estilo.css">
+
+        <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+<header>
+                <div class="topo">
+                        <a id="logo" href="index.html">Mario's Pizzeria</a>
+                        <nav>
+                        
+                        <ul>
+                                <li><a href="index.html">Início</a></li>
+                                <li><a href="cardapio.html">Cardápio</a></li>
+                                <li><a href="galeria.html">Galeria</a></li>
+                                <li><a href="sobre.html">Sobre</a></li>
+                                <li><a href="contato.html">Contato</a></li>
+
+                        </ul>                                                   
+                </nav>
+        </div>  
+</header> 
+
+<main>
+     <section class="contato">
+        <h1>Entre em contato</h1>
+        <p>
+
+        <div class="contato-info">
+
+              <h2>Fale conosco</h2>
+              
+              <p><strong>Telefone:</strong> (31)1111-1111</p>
+              <p><strong>Whatsapp:</strong> (31)9999-9999</p>
+              <p><strong>Endereço:</strong> Dinossaur Land</p>
+              <p><strong>Horário: </strong> Terça a domingo, das 18h às23</p>
+
+        </div>
+        
+        <div class="contato-formulario">
+
+                <h2>Envie sua mensagem</h2>
+
+                <form id="formilario" onsubmit="return validar()">
+
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" required> 
+
+
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" required>
+
+
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem"  rows="5" required></textarea>
+
+                        <button type="submit">Enviar mensagem</button>
+
+                </form>
+
+         </div>                 
+
+ </section>
+
+</main>
+
+
+</main>
+
+</body>
+
+</html>

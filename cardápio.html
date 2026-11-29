@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head> 
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Mario's Pizzeria</title>
+
+        <link rel="stylesheet" href="estilo.css">
+
+        <script src="script.js" defer></script>
+
+</head>
+
+<body> 
+
+<header>
+                <div class="topo">
+                        <a id="logo" href="index.html">Mario's Pizzeria</a>
+                <nav>
+                        
+                        <ul>
+                                <li><a href="index.html">Início</a></li>
+                                <li><a href="cardapio.html">Cardápio</a></li>
+                                <li><a href="galeria.html">Galeria</a></li>
+                                <li><a href="sobre.html">Sobre</a></li>
+                                <li><a href="contato.html">Contato</a></li>
+
+                        </ul>                                                   
+                </nav>
+        </div>  
+</header> 
+       
+ <main>      
+
+        <h1>Cardápio</h1>
+
+        <a class="botao-pedido" href="https://wa.me/5531997961089"target="_blank">
+            Faça seu pedido pelo Whatsapp
+        </a>
+
+          <p class="descrição-cardapio">
+                  Pode parecer pequeno, mas esse cardápio pode duplicar sua força:
+                       
+                 <strong>4 Pizzas</strong>&<strong>4 Massas</strong>;
+                 Clássias com receita Itáliana.
+                        
+           </p>
+
+         <h2>Pizzas</h2>
+         <img src="imagens/pizzas.jfif" alt="Pizzas">
+
+         <div class="cards cardapio-lista">
+
+           <div class="card">
+                        
+                <div class="card-texto">
+
+                        <button class="adicionar-carrinho"
+                        type="button"
+                        data-nome="(Luigi) Margherita"   
+                        data-preco="49.00"
+                        onclick="adicionarProduto('(Luigi) Margherita', 49.00)">
+                      Adicionar ao carrinho  
+               
+                        </button>
+               
+                    <h3>(Luigi) margherita</h3>
+                       <p class="preco">R$ 49,00</p>
+                         <p class="ingredientes">
+
+                            Molho de tomate fresco, mozzarella, manjericão e azeite extravirgem. Uma combinação clássica que representa a tradição napolitana.
+                       
+                       </p>
+
+                </div>
+         </div>
+                        
+        <div class="card">
+                <div class="card-texto">
+
+                         <button class="adicionar-carrinho"
+                        type="button"
+                        data-nome="(Mario) Pepperoni"   
+                        data-preco="54.00"
+                        onclick="adicionarProduto('(Mario) Pepperoni', 54.00)">
+                      Adicionar ao carrinho  
+                </button>
+
+        <h3>(Mario) Pepperoni</h3>
+        <p class="preco">R$ 54,00</p>
+        <p class="ingredientes">
+                              
+                 Molho de tomate fresco, mozzarella, fatias de pepperoni e óregano.
+                 </p>
+
+            </div>     
+           </div>
+        
+        <div class="card">
+                        
+                <div class="card-texto">
+
+                         <button class="adicionar-carrinho"
+                        type="button"
+                        data-nome="(Yoshi) Quatro Queijos"   
+                        data-preco="57.00"
+                      onclick="adicionarProduto('(Yoshi) Quatro Queijos', 57.00)">
+                      Adicionar ao carrinho 
+                </button>
+
+        <h3>(Yoshi) Quatro Queijos</h3>
+        <p class="preco">R$ 57,00</p>
+        <p class="ingredientes">
+                Molho de tomate fresco, mozzarella, parmezão, provolone, catupity e óregano.
+                </p>
+           </div>
+          </div>
+
+         <div class="card">
+                        
+                <div class="card-texto">   
+
+                 <button class="adicionar-carrinho"
+                        type="button"
+                        data-nome="(Princesa Peach)Farago Catupiri"   
+                        data-preco="52.00"
+                        
+                      onclick="adicionarProduto('(Princesa Peach)Farago Catupiri', 52.00)">
+                      Adicionar ao carrinho 
+                </button>               
+       
+        <h3>(Princesa Peach)Farago Catupiri</h3>        
+        <p class="preco">R$ 52,00</p>
+        <p class="ingredientes">
+                Molho de tomate fresco, frango desfiado, cebola, azeitonas pretas, catupiry e óregano.
+                </p>
+           </div>
+        </div>
+ 
+                        
+        <h2>Massas</h2>
+
+        <img src="imagens/massas.jfif" alt="Massas">
+        <div class="cards cardapio-lista">
+                        
+              <div class="card">
+
+                <div class="card-texto">
+
+                         <button class="adicionar-carrinho"
+                        type="button"
+                        data-nome="(Bowser) Espaguete"   
+                        data-preco="42.00"
+                    
+                      onclick="adicionarProduto('(Bowser) Espaguete', 42.00)"> 
+                      Adicionar ao carrinho 
+                </button>
+
+                        
+        <h3>(Bowser) Espaguete</h3>
+        <p class="preco">R$ 42,00</p>
+        <p class="ingredientes">
+                Massa tipo Espaguete, bochecha de porco , gemas de ovos, queijo pecorino e pimenta do reino.
+                </p>
+             </div>
+           </div>     
+                        
+        <div class="card">
+        <div class="card-texto">
+
+                 <button class="adicionar-carrinho"
+                        type="button"
+                        data-nome="(Wart) Penne Rigate"   
+                        data-preco="49.00"
+                    
+                      onclick="adicionarProduto('(Wart) Penne Rigate', 49.00)"> 
+                      Adicionar ao carrinho  
+                </button>
+
+        <h3>(Wart) Penne Rigate</h3>
+        <p class="preco">R$ 49,00</p>
+        <p class="ingredientes">
+                Massa tipo Penne, molho de tomate fresco com ervas e especiarias, creme de leite, reguiejão cremosoe e folhas de majericão.
+                </p>
+              </div>
+           </div>   
+
+                        
+        <div class="card">
+        <div class="card-texto">
+
+                 <button class="adicionar-carrinho"
+                        type="button"
+                        data-nome="(Donkey Kong) Fusilli à Toscana"   
+                        data-preco="62.00"
+                      
+                       onclick="adicionarProduto('(Donkey Kong) Fusilli à Toscana', 62.00)">
+                       Adicionar ao carrinho    
+                </button>
+
+        <h3>(Donkey Kong) Fusilli à Toscana</h3>
+        <p class="preco">R$ 62,00</p>
+        <p class="ingredientes">
+                Massa tipo Fusilli, ervas e especiárias , Linguiça toscana, molho de tomate fresco, Quijo gorgonzola, e óregano.
+                </p>
+           </div>
+         </div>
+
+                        
+        <div class="card">
+        <div class="card-texto">
+
+                 <button class="adicionar-carrinho"
+                        type="button"
+                        data-nome="(King Boo) Rigatoni à cabonara"   
+                        data-preco="75.00"
+                  
+                       onclick="adicionarProduto('(King Boo) Rigatoni à cabonara', 75.00)"> 
+                       Adicionar ao carrinho 
+                </button>
+
+        <h3>(King Boo) Rigatoni à cabonara</h3>
+        <p class="preco">R$ 75,00</p>
+        <p class="ingredientes">
+                  Massa Tipo Rigatoni, molho de tomate fresco, Presunto , alho, creme de leite e pimenta do reitno.
+                </p>
+                
+               </div>
+            </div>
+
+            <h2>Bebidas</h2>
+
+        <img src="imagens/bebidas.jfif" alt="Bebidas">
+        <div class="cards cardapio-lista">
+        
+        <div class="card">
+        <div class="card-texto">
+
+                 <button class="adicionar-carrinho"
+                        type="button"
+                        data-nome="Vinho suave 350ml"   
+                        data-preco="17.00"
+                      
+                       onclick="adicionarProduto('Vinho suave 350ml', 17.00)"> 
+                       Adicionar ao carrinho 
+                </button>
+   
+        
+        <h3>Vinho suave 350ml</h3>
+        <p class="preco">R$ 17,00</p>
+        <p class="ingredientes">
+                Vinho tinto suave da casa, taça 350ml.
+                </p>
+             </div>
+           </div>   
+
+        <div class="card">
+        <div class="card-texto">
+
+                 <button class="adicionar-carrinho"
+                        type="button"
+                        data-nome="Refrigerantes lata 350ml"   
+                        data-preco="8.00"
+          
+                       onclick="adicionarProduto('Refrigerantes lata 350ml', 8.00)"> 
+                       Adicionar ao carrinho 
+                </button>
+   
+
+        <h3>Refrigerantes lata 350ml</h3>
+        <p class="preco">R$ 8,00</p>
+        <p class="ingredientes">
+                Coca cola, Guaraná , Fanta uva ou laranja.
+                </p>
+             </div>
+           </div>     
+                        
+       <div class="card">
+        <div class="card-texto">
+
+                 <button class="adicionar-carrinho"
+                        type="button"
+                        data-nome="Suco Natural 300ml"   
+                        data-preco="9.50"
+
+                       onclick="adicionarProduto('Suco Natural 300ml', 9.50)"> 
+                       Adicionar ao carrinho 
+                </button>
+
+        <h3>Suco Natural 300ml</h3>
+        <p class="preco">R$ 9,50</p>
+        <p class="ingredientes">
+                Laranja, Abacaxi c/ Hortelã, limonada suiça.
+                </p>
+              </div>
+           </div>   
+
+        <div class="card">
+        <div class="card-texto">
+
+                 <button class="adicionar-carrinho"
+                        type="button"
+                        data-nome="Agua mineral 500ml"   
+                        data-preco="5.00"
+                 
+                       onclick="adicionarProduto('Agua mineral 500ml', 5.00)"> 
+                       Adicionar ao carrinho  
+                </button>
+        
+        <h3>Agua mineral 500ml</h3>
+        <p class="preco">R$ 5,00</p>
+        <p class="ingredientes">
+                Agua mineral c/ gás, Agua mineral s/gás.
+                </p>
+           
+               </div>
+            </div>
+         </div>           
+
+         <a class="botao-pedido" href="https://wa.me/5531997961089"target="_blank">
+            Faça seu pedido pelo Whatsapp
+        </a>
+
+<section class="carrinho">
+
+        <h2>Meu Carrinho</h2>
+
+        <div id="itensCarrinho">
+              <p>Seu carrinho está vazio.</p>
+        </div>
+
+        <h3>Total: R$ <span id="totalcarrinho">0,00</span></h3>
+
+        <button id="finalizarPedido" type="button"> 
+                Finalizar pedido
+        </button>
+ </section>                      
+ 
+
+
+</main>
+
+
+<footer>
+        
+</footer>
+</body>
+</html>
